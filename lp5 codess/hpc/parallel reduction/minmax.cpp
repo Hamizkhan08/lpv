@@ -48,3 +48,26 @@
     cout << "The average is: " << average(arr, n) << '\n';
     return 0;
   }
+
+
+/*
+int main(){
+    int n;
+
+    cout << "Enter number of elements: ";
+    cin >> n;
+
+    int arr[n];   // dynamic array
+
+    cout << "Enter elements:\n";
+    for(int i = 0; i < n; i++){
+        cin >> arr[i];
+    }
+
+    cout << "The minimum value is: " << minval(arr, n) << '\n';
+    cout << "The maximum value is: " << maxval(arr, n) << '\n';
+    cout << "The summation is: " << sum(arr, n) << '\n';
+    cout << "The average is: " << average(arr, n) << '\n';
+
+    return 0;
+}*/
